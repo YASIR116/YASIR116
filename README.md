@@ -14,7 +14,7 @@
 
 I'm **Mohammed Yasir**, an M.Tech Integrated student in Computer Science & Engineering at **SRMIST, Chennai** (2023–2028), specialising in **Cybersecurity & Digital Forensics**.
 
-My work sits on both sides of network security: **recon and vulnerability assessment** on the offensive side, and **honeypot-driven intrusion detection and prevention** on the defensive side. My main build so far is a decoy-based IDS/IPS that turns honeypot and Suricata logs into ML detections and automatic IP blocking, built with two teammates. Day to day I practise ethical hacking and penetration testing on Kali Linux, and I've interned in the field at **ShadowFox** and **CFSS Global**.
+My work sits on both sides of network security: **recon and vulnerability assessment** on the offensive side, and **honeypot-driven intrusion detection and prevention** on the defensive side. My main build so far is a decoy-based IDS/IPS that turns honeypot and Suricata logs into ML detections and automatic IP blocking, built with two teammates. Day to day I practise ethical hacking and penetration testing on Kali Linux, and I've interned in the field at **ShadowFox**.
 
 **Open to cybersecurity internships** (Chennai, hybrid or remote).
 
